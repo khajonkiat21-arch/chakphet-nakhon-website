@@ -1,0 +1,9 @@
+<svg width="1000" height="750" viewBox="0 0 1000 750" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1000" height="750" fill="#FFF7CC"/>
+  <rect x="110" y="210" width="780" height="420" rx="20" fill="#FFFFFF" stroke="#222222" stroke-width="16"/>
+  <rect x="150" y="150" width="700" height="100" rx="16" fill="#FFD400" stroke="#222222" stroke-width="16"/>
+  <text x="500" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#222222">ร้านจักรเพชรนคร</text>
+  <rect x="190" y="310" width="250" height="320" fill="#222222" opacity=".82"/>
+  <rect x="500" y="310" width="290" height="180" rx="16" fill="#FFF7CC" stroke="#222222" stroke-width="12"/>
+  <rect x="520" y="525" width="250" height="52" rx="12" fill="#FFD400"/>
+</svg>

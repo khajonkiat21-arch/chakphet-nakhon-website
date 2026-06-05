@@ -1,0 +1,9 @@
+<svg width="900" height="650" viewBox="0 0 900 650" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="650" fill="#FFFFFF"/>
+  <rect x="120" y="135" width="660" height="350" rx="28" fill="#FFF7CC" stroke="#222222" stroke-width="14"/>
+  <path d="M250 360H610" stroke="#222222" stroke-width="38" stroke-linecap="round"/>
+  <path d="M330 245H520" stroke="#222222" stroke-width="50" stroke-linecap="round"/>
+  <path d="M605 200L705 300" stroke="#FFD400" stroke-width="42" stroke-linecap="round"/>
+  <path d="M620 185L720 285" stroke="#222222" stroke-width="12" stroke-linecap="round"/>
+  <text x="450" y="575" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#222222">Repair Work</text>
+</svg>

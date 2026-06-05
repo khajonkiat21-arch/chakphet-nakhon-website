@@ -1,0 +1,13 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" fill="#FFF7CC"/>
+  <rect x="110" y="590" width="980" height="72" rx="18" fill="#222222"/>
+  <rect x="210" y="250" width="640" height="150" rx="42" fill="#FFFFFF" stroke="#222222" stroke-width="18"/>
+  <rect x="770" y="350" width="110" height="250" rx="34" fill="#FFFFFF" stroke="#222222" stroke-width="18"/>
+  <rect x="305" y="420" width="450" height="95" rx="26" fill="#FFD400" stroke="#222222" stroke-width="18"/>
+  <circle cx="265" cy="635" r="48" fill="#FFD400" stroke="#222222" stroke-width="16"/>
+  <circle cx="790" cy="635" r="48" fill="#FFD400" stroke="#222222" stroke-width="16"/>
+  <path d="M890 290H990" stroke="#222222" stroke-width="18" stroke-linecap="round"/>
+  <path d="M945 290V575" stroke="#222222" stroke-width="14" stroke-linecap="round"/>
+  <path d="M585 250V175C585 142 612 115 645 115H745" stroke="#222222" stroke-width="18" stroke-linecap="round"/>
+  <text x="600" y="765" text-anchor="middle" font-family="Arial, sans-serif" font-size="58" font-weight="700" fill="#222222">Industrial Sewing Machine</text>
+</svg>

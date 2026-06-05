@@ -1,0 +1,8 @@
+<svg width="900" height="650" viewBox="0 0 900 650" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="650" fill="#FFFFFF"/>
+  <rect x="90" y="95" width="720" height="460" rx="28" fill="#FFF7CC" stroke="#222222" stroke-width="12"/>
+  <text x="450" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="54" font-weight="700" fill="#222222">Google Reviews</text>
+  <text x="450" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="78" font-weight="700" fill="#FFD400">★★★★★</text>
+  <rect x="190" y="350" width="520" height="28" rx="14" fill="#222222" opacity=".4"/>
+  <rect x="230" y="405" width="440" height="28" rx="14" fill="#222222" opacity=".25"/>
+</svg>
